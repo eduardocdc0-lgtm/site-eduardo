@@ -11,7 +11,7 @@ e desconfia de advogado de internet. Quer saber se tem direito e se o escritóri
 
 ## O que o site tem que fazer
 
-Levar a pessoa pro WhatsApp do escritório, (81) 99930-4526. Nas páginas do BPC autista o número é o de Emanuele, (81) 99281-9155. É a única ação. Tudo o mais é prova de que o
+Levar a pessoa pro WhatsApp do escritório, (81) 99930-4526. Nas páginas do BPC autista e na de pedido em análise o número é o de Emanuele, (81) 99281-9155. É a única ação. Tudo o mais é prova de que o
 escritório é real: foto, endereço, OAB, avaliações no Google.
 
 ## Produtos
@@ -33,4 +33,4 @@ A mesma do Instagram e da página de links da bio: preto e branco, Poppins, caix
 ## Páginas
 
 `index.html` (principal), `bpc-autista-negado/deficiencia` e `/renda` (campanha do Google Ads, ainda na
-marca azul antiga), `imersao/` e `mentoria/` (produto pra advogado, outro público), `privacidade/`.
+marca azul antiga), `pedido-em-analise/` (campanha de pedido parado no INSS, no visual da home, número de Emanuele), `imersao/` e `mentoria/` (produto pra advogado, outro público), `privacidade/`.
