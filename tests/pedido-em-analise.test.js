@@ -50,3 +50,10 @@ test("imagem, script e âncora da página existem", () => {
   for (const a of arquivos) assert.ok(fs.existsSync(path.join(raiz, a)), a);
   for (const a of links.filter((l) => /^#./.test(l))) assert.ok(html.includes(`id="${a.slice(1)}"`), a);
 });
+
+test("a primeira dobra é a arte da campanha, clicável, e a segunda é o mandado de segurança", () => {
+  const secoes = [...html.matchAll(/<section[\s\S]*?<\/section>/g)].map((m) => m[0]);
+  assert.match(secoes[0], /<a href="https:\/\/wa\.me\/5581992819155[^>]*>\s*<img src="\/img\/pedido-em-analise\.webp"/);
+  assert.match(secoes[1], /<h2>[^<]*mandado de segurança/);
+  assert.match(secoes[1], /depende do seu direito/);
+});
