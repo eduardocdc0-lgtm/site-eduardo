@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pedido em análise no INSS e não anda? | Eduardo Rodrigues Advocacia</title>
+<meta name="description" content="Aposentadoria, BPC ou auxílio-doença parado em análise no INSS. Veja por que o pedido trava, o que conferir no Meu INSS e o que dá pra fazer.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="canonical" href="https://adveduardorodrigues.com.br/pedido-em-analise/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seu pedido no INSS está em análise e não anda?">
+<meta property="og:description" content="Veja por que o pedido trava e o que dá pra fazer.">
+<meta property="og:image" content="https://adveduardorodrigues.com.br/img/escritorio.jpg">
+<meta property="og:url" content="https://adveduardorodrigues.com.br/pedido-em-analise/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Google tag (gtag.js): conversão do Google Ads; o evento dispara em /js/conversao.js no clique do WhatsApp -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16981875984"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-16981875984');
+</script>
+<script defer src="/js/conversao.js"></script>
+<style>
+  /* 16/12/2026: página da campanha de pedido em análise, no mesmo visual da home. */
+  :root{
+    --preto:#0B0B0B; --branco:#FFFFFF; --cinza:#8C8C8C; --cinza-claro:#EFEFEF;
+    --cinza-escuro:#3A3A3A; --cinza-no-branco:#666666; --linha:#2A2A2A; --linha-clara:#DDDDDD;
+    --wrap:1040px;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--branco);color:var(--preto);font-family:'Poppins',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:var(--preto);color:var(--branco)}
+  .preto ::selection{background:var(--branco);color:var(--preto)}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-weight:600;line-height:1.2;text-wrap:balance}
+  h2{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.015em}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza-no-branco);margin-bottom:14px}
+  .preto{background:var(--preto);color:var(--branco)}
+  .preto .eyebrow{color:var(--cinza)}
+  .nw{white-space:nowrap}
+  section{padding:64px 0}
+  @media(min-width:760px){section{padding:96px 0}}
+
+  .botao{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:14px 22px;
+    border:1px solid var(--branco);font-weight:500;font-size:15px;line-height:1.2;
+    transition:background .15s ease,color .15s ease}
+  .botao svg{width:22px;height:22px;flex:0 0 auto}
+  .botao.cheio{background:var(--branco);color:var(--preto)}
+  .botao.escuro{background:var(--preto);color:var(--branco);border-color:var(--preto)}
+  .botao:active{transform:translateY(1px)}
+  @media(hover:hover){
+    .botao.cheio:hover{background:var(--cinza-claro);border-color:var(--cinza-claro)}
+    .botao.escuro:hover{background:var(--cinza-escuro);border-color:var(--cinza-escuro)}
+  }
+  :focus-visible{outline:2px solid currentColor;outline-offset:4px}
+  .link{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+
+  /* topo */
+  .topo{position:sticky;top:0;z-index:20;background:var(--preto);color:var(--branco);border-bottom:1px solid var(--linha)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .marca{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+  .marca img{height:26px;width:auto}
+  .topo .botao{min-height:40px;padding:8px 16px;font-size:13px}
+  @media(max-width:719px){.topo .botao{display:none}}
+
+  /* primeira dobra */
+  .dobra{padding:48px 0 56px}
+  .dobra .wrap{display:grid;gap:32px}
+  .dobra h1{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.02em;max-width:14em}
+  .dobra .sub{margin-top:18px;font-size:17px;color:var(--cinza-claro);max-width:34em}
+  .dobra .acao{margin-top:28px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+  .dobra .botao{width:100%}
+  .prova{margin-top:28px;padding-top:22px;border-top:1px solid var(--linha);display:grid;gap:10px;font-size:14px;color:var(--cinza-claro)}
+  .prova b{color:var(--branco);font-weight:500}
+  .foto-dobra{border:1px solid var(--linha);overflow:hidden;aspect-ratio:4/5;background:var(--cinza-escuro)}
+  .foto-dobra img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+  @media(max-width:759px){
+    .dobra{padding:20px 0 40px}
+    .dobra .wrap{gap:22px}
+    .foto-dobra{order:-1;aspect-ratio:4/3;max-height:38vh;width:100%}
+    .foto-dobra img{object-position:center 22%}
+    .dobra .sub{font-size:16px;margin-top:14px}
+    .dobra .acao{margin-top:22px}
+  }
+  @media(min-width:760px){
+    .dobra{padding:80px 0 88px}
+    .dobra .wrap{grid-template-columns:minmax(0,1fr) 360px;gap:64px;align-items:center}
+    .dobra .botao{width:auto;min-width:320px}
+  }
+
+  /* casos */
+  .casos{display:grid;gap:14px;margin-top:36px}
+  .caso{border:1px solid var(--linha-clara);padding:22px 20px;display:flex;flex-direction:column;gap:10px}
+  .caso h3{font-size:18px;font-weight:500}
+  .caso p{color:var(--cinza-escuro);font-size:15px}
+  .caso .tipo{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza-no-branco)}
+  .caso a{margin-top:auto;align-self:stretch;display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 16px;border:1px solid var(--preto);font-weight:500;font-size:15px;cursor:pointer;transition:background .15s,color .15s}
+  .caso a::after{content:"";width:7px;height:7px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+  @media(hover:hover){.caso a:hover{background:var(--preto);color:var(--branco)}}
+  .outros{margin-top:22px;font-size:15px;color:var(--cinza-escuro)}
+  @media(min-width:760px){.casos{grid-template-columns:1fr 1fr;gap:20px}}
+
+  /* nordeste */
+  .nordeste .wrap{display:grid;gap:36px}
+  .nordeste p{font-size:17px;color:var(--cinza-claro);max-width:34em;margin-top:16px}
+  .estados{margin-top:26px;padding-top:18px;border-top:1px solid var(--linha);font-size:13px;font-weight:500;letter-spacing:.14em;color:var(--branco);line-height:2}
+  .foto-nordeste{border:1px solid var(--linha);overflow:hidden;aspect-ratio:3/4;background:var(--cinza-escuro)}
+  .foto-nordeste img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  @media(min-width:760px){.nordeste .wrap{grid-template-columns:minmax(0,1fr) 340px;gap:72px;align-items:center}}
+
+  /* como funciona */
+  .passos{counter-reset:passo;list-style:none;margin-top:36px;display:grid;gap:22px}
+  .passos li{counter-increment:passo;position:relative;padding-left:52px;font-size:16px}
+  .passos li b{display:block;font-weight:500;font-size:17px;margin-bottom:4px}
+  .passos li::before{content:counter(passo);position:absolute;left:0;top:2px;width:34px;height:34px;border:1px solid var(--preto);
+    display:flex;align-items:center;justify-content:center;font-weight:500;font-size:15px}
+  @media(min-width:760px){.passos{grid-template-columns:1fr 1fr;gap:32px 48px}}
+
+  /* dúvidas */
+  .duvidas{margin-top:28px;border-top:1px solid var(--preto);padding-top:6px}
+  .duvidas details{border-bottom:1px solid var(--linha-clara)}
+  .duvidas summary{list-style:none;cursor:pointer;padding:18px 40px 18px 0;font-weight:500;font-size:17px;position:relative;min-height:56px}
+  .duvidas summary::-webkit-details-marker{display:none}
+  .duvidas summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:26px;font-weight:400;line-height:1}
+  .duvidas details[open] summary::after{content:"–"}
+  .duvidas .r{padding:0 0 20px;color:var(--cinza-escuro);font-size:15px;max-width:40em}
+
+  /* contato */
+  .contato .cx{border:1px solid var(--linha-clara);padding:28px 22px;display:grid;gap:24px}
+  .contato p{color:var(--cinza-escuro);font-size:16px;margin-top:12px;max-width:34em}
+  .contato .botao{margin-top:22px;width:100%}
+  .contato .tel{margin-top:14px;font-size:14px;color:var(--cinza-escuro)}
+  .foto-contato{justify-self:center}
+  .foto-contato{overflow:hidden;aspect-ratio:3/4;background:var(--cinza-claro);max-width:220px}
+  .foto-contato img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  @media(min-width:760px){
+    .contato .cx{grid-template-columns:minmax(0,1fr) 220px;padding:44px 48px;align-items:center}
+    .contato .botao{width:auto}
+  }
+
+  footer{padding:40px 0 110px;border-top:1px solid var(--linha);font-size:13px;color:var(--cinza);line-height:1.7}
+  footer b{color:var(--branco);font-weight:500}
+  footer .cols{display:grid;gap:22px}
+  footer a{border-bottom:1px solid var(--linha)}
+  footer .aviso{margin-top:26px;padding-top:18px;border-top:1px solid var(--linha);font-size:12px;max-width:46em}
+  @media(min-width:760px){footer{padding-bottom:48px}footer .cols{grid-template-columns:1fr 1fr 1fr}}
+
+  /* barra fixa no celular: o botão de WhatsApp nunca some */
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--preto);padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    border-top:1px solid var(--linha)}
+  .barra .botao{width:100%;min-height:52px}
+  .barra{transition:transform .2s ease}
+  .barra.escondida{transform:translateY(110%)}
+  @media(min-width:720px){.barra{display:none}}
+
+  /* tela do Meu INSS */
+  .tela{border:1px solid var(--linha);background:var(--branco);color:var(--preto)}
+  .tela .cab{padding:16px 18px;border-bottom:1px solid var(--linha-clara);font-size:15px;font-weight:500}
+  .tela .ped{padding:20px 18px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+  .tela .ped + .ped{border-top:1px solid var(--linha-clara)}
+  .tela .ped svg{width:36px;height:36px}
+  .tela .nome{font-size:15px;color:var(--cinza-escuro)}
+  .tela .sit{margin-top:8px;font-size:19px;font-weight:600;line-height:1.3}
+  .tela .sit.viva{display:inline-block;border:2px solid #B3261E;padding:8px 12px}
+  .legenda{margin-top:12px;font-size:13px;color:var(--cinza)}
+  @media(min-width:760px){.dobra .wrap{grid-template-columns:minmax(0,1fr) 400px}}
+  /* no celular o link sai pra tela do INSS aparecer sem rolar */
+  @media(max-width:759px){.dobra .acao .link{display:none}.dobra .prova{margin-top:22px;padding-top:18px}}
+  .motivos{margin-top:36px;border-top:1px solid var(--preto)}
+  .motivos div{padding:22px 0;border-bottom:1px solid var(--linha-clara);display:grid;gap:6px}
+  .motivos dt{font-weight:500;font-size:18px;line-height:1.35}
+  .motivos dd{color:var(--cinza-escuro);font-size:16px}
+  @media(min-width:760px){.motivos div{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
+    .casos.tres{grid-template-columns:repeat(3,1fr)}.passos.tres{grid-template-columns:repeat(3,1fr)}}
+  .recado{margin-top:32px;padding:18px 20px;background:var(--cinza-claro);font-size:16px;max-width:44em}
+  .recado b{font-weight:600}
+  .contato .tel a{text-decoration:underline;text-underline-offset:4px;display:inline-flex;min-height:44px;align-items:center}
+  .duvidas summary:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#topo"><img src="/img/logo-er-white.png" alt="" width="26" height="33"><span>Eduardo Rodrigues</span></a>
+    <a class="botao cheio" href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20pedido%20no%20INSS%20est%C3%A1%20em%20an%C3%A1lise.">WhatsApp</a>
+  </div>
+</header>
+
+<section id="topo" class="dobra preto">
+  <div class="wrap">
+    <div>
+      <h1>Seu pedido no INSS está em análise e não anda?</h1>
+      <p class="sub">O escritório olha o que aconteceu no seu pedido e explica o que dá pra fazer enquanto o INSS não responde. Vale pra aposentadoria, BPC e auxílio-doença.</p>
+      <div class="acao">
+        <a class="botao cheio" href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20pedido%20no%20INSS%20est%C3%A1%20em%20an%C3%A1lise.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+          Falar sobre o meu pedido
+        </a>
+        <a class="link" href="#motivos">Por que o pedido fica parado</a>
+      </div>
+      <div class="prova">
+        <span><b>OAB/PE 64.717</b> · Eduardo Henrique Mara Rodrigues</span>
+        <span><b>Nota 5,0 no Google</b> · 188 avaliações</span>
+      </div>
+    </div>
+    <div>
+      <div class="tela" role="img" aria-label="Tela de Consultar Pedidos do Meu INSS, com um pedido de BPC em análise e uma avaliação social já concluída">
+        <div class="cab">Consultar Pedidos</div>
+        <div class="ped"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5h18M9 31h18M11 5v5c0 4 7 6 7 8s-7 4-7 8v5M25 5v5c0 4-7 6-7 8s7 4 7 8v5"/></svg><div><p class="nome">Benefício assistencial à pessoa com deficiência</p><p class="sit viva">Em análise</p></div></div>
+        <div class="ped"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="18" r="13"/><path d="m12 18 4.500 4.500L24.500 14"/></svg><div><p class="nome">Avaliação social, BPC/LOAS</p><p class="sit">Concluída</p></div></div>
+      </div>
+      <p class="legenda">Ilustração da tela de pedidos do Meu INSS.</p>
+    </div>
+  </div>
+</section>
+
+<section id="motivos">
+  <div class="wrap">
+    <h2>Por que o pedido fica parado.</h2>
+    <dl class="motivos">
+      <div><dt>O INSS pediu um documento e ninguém viu</dt><dd>Isso se chama exigência. O aviso aparece dentro do Meu INSS e tem prazo pra responder. Muita gente só descobre quando o pedido já foi negado.</dd></div>
+      <div><dt>Falta um exame ou uma avaliação</dt><dd>No BPC e no auxílio-doença, o INSS pode marcar atendimento antes de decidir. Se a data passou ou nunca foi marcada, o pedido não sai do lugar.</dd></div>
+      <div><dt>O cadastro não bate</dt><dd>Emprego sem data de saída, contribuição que não aparece, CadÚnico vencido. O servidor para ali até alguém corrigir.</dd></div>
+      <div><dt>Está tudo entregue e o INSS não decidiu</dt><dd>Acontece também. Aí vale olhar há quanto tempo o pedido está completo, porque a lei dá prazo pro INSS responder.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="conferir" style="padding-top:0">
+  <div class="wrap">
+    <h2>Dá pra conferir agora, pelo celular.</h2>
+    <ol class="passos tres">
+      <li><b>Abra o Meu INSS</b>Entre com a sua conta gov.br e toque em Consultar Pedidos.</li>
+      <li><b>Toque em Detalhar</b>Veja a data em que você deu entrada e se tem alguma exigência aberta.</li>
+      <li><b>Tire um print e mande</b>Com essa tela o escritório já entende em que pé está o seu pedido.</li>
+    </ol>
+    <p class="recado"><b>Não passe a sua senha do gov.br.</b> O escritório nunca pede senha por mensagem.</p>
+  </div>
+</section>
+
+<section id="prazo" class="nordeste preto">
+  <div class="wrap">
+    <div>
+      <h2>O INSS já tem tudo e não responde. E agora?</h2>
+      <p>Quando o pedido está completo e o prazo passou, o advogado avalia se cabe levar a demora pra Justiça. O nome disso é mandado de segurança.</p>
+      <p>O juiz pode mandar o INSS decidir. Se a resposta vai ser sim ou não, isso depende do seu direito e dos seus documentos. Por isso o escritório olha o caso antes de falar em processo.</p>
+    </div>
+    <div class="foto-nordeste"><img src="/img/eduardo-trabalhando.webp" alt="Eduardo Rodrigues, advogado, de blazer azul e braços cruzados" width="760" height="1140" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="casos">
+  <div class="wrap">
+    <h2>Qual pedido está parado?</h2>
+    <div class="casos tres">
+      <article class="caso">
+        <span class="tipo">Aposentadoria</span>
+        <h3>Pediu pra se aposentar e o INSS não responde?</h3>
+        <p>Por idade, da roça ou por tempo de contribuição. O que mais segura é vínculo e contribuição que não aparecem direito no cadastro.</p>
+        <a href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20minha%20aposentadoria%20est%C3%A1%20em%20an%C3%A1lise%20no%20INSS.">Falar da aposentadoria</a>
+      </article>
+      <article class="caso">
+        <span class="tipo">BPC/LOAS</span>
+        <h3>O BPC não sai da análise?</h3>
+        <p>Do idoso, do adulto ou da criança com deficiência. Vale olhar o CadÚnico, a renda da casa e se as avaliações já foram feitas.</p>
+        <a href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20BPC%20est%C3%A1%20em%20an%C3%A1lise%20no%20INSS.">Falar do BPC</a>
+      </article>
+      <article class="caso">
+        <span class="tipo">Auxílio-doença</span>
+        <h3>Tá sem trabalhar e sem resposta do INSS?</h3>
+        <p>Separe o laudo ou atestado que diz por quanto tempo você precisa ficar afastado. É a primeira coisa que o escritório vai olhar.</p>
+        <a href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20aux%C3%ADlio-doen%C3%A7a%20est%C3%A1%20em%20an%C3%A1lise%20no%20INSS.">Falar do auxílio-doença</a>
+      </article>
+    </div>
+    <p class="outros">Se o seu pedido é de outro benefício, chama no WhatsApp e diz qual é.</p>
+  </div>
+</section>
+
+<section id="duvidas" style="padding-top:0">
+  <div class="wrap">
+    <h2>O que mais perguntam.</h2>
+    <div class="duvidas">
+      <details open><summary>Cancelo e peço de novo?</summary><p class="r">Não cancele antes de conversar com alguém que entenda. A data em que você deu entrada pode contar pros valores atrasados, e um pedido novo começa com outra data.</p></details>
+      <details><summary>Demorar quer dizer que vão negar?</summary><p class="r">Não dá pra saber só pela demora. Tem pedido parado por falta de um documento simples e tem pedido completo esperando servidor.</p></details>
+      <details><summary>Com advogado sai mais rápido?</summary><p class="r">Ninguém sério promete prazo. O que o advogado faz é achar o que está travando, responder o que o INSS pediu e avaliar se a demora pode ir pra Justiça.</p></details>
+      <details><summary>Já tenho advogado nesse pedido. Posso chamar?</summary><p class="r">Fale primeiro com quem já cuida do seu caso. É essa pessoa que conhece o que foi feito até aqui.</p></details>
+      <details><summary>Como funciona o honorário?</summary><p class="r">O escritório explica no WhatsApp, antes de qualquer assinatura. Nada é cobrado sem você saber antes.</p></details>
+      <details><summary>Como sei que não é golpe?</summary><p class="r">O advogado é Eduardo Henrique Mara Rodrigues, OAB/PE 64.717. Você confere no <a class="link" href="https://cna.oab.org.br/" target="_blank" rel="noopener">cadastro nacional da OAB</a> e lê as <a class="link" href="https://www.google.com/search?q=Eduardo+Rodrigues+Advogado+Carpina" target="_blank" rel="noopener">avaliações no Google</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="cx">
+      <div>
+        <h2>Manda o print do seu pedido.</h2>
+        <p>Diga qual benefício você pediu e quando deu entrada. O escritório olha e responde com sinceridade, inclusive quando o certo ainda é esperar.</p>
+        <a class="botao escuro" href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20pedido%20no%20INSS%20est%C3%A1%20em%20an%C3%A1lise.">Falar sobre o meu pedido</a>
+        <p class="tel">WhatsApp e ligação: <a class="nw" href="tel:+5581992819155">(81) 99281-9155</a></p>
+      </div>
+      <div class="foto-contato"><img src="/img/eduardo-whatsapp.webp" alt="Eduardo Rodrigues com o tablet na mão, lendo um caso" width="640" height="960" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="preto">
+  <div class="wrap">
+    <div class="cols">
+      <div><b>Eduardo Rodrigues Advocacia</b><br>Eduardo Henrique Mara Rodrigues Sociedade Individual de Advocacia<br>CNPJ 61.237.692/0001-80<br>OAB/PE 64.717</div>
+      <div><b>Endereço</b><br>Rua Djalma Dutra, 123A, São Sebastião<br>Carpina/PE, CEP 55818-340</div>
+      <div><b>Atendimento</b><br>Pelo WhatsApp, em todo o Nordeste<br>Presencial com hora marcada</div>
+    </div>
+    <p class="aviso">Conteúdo informativo, conforme o Provimento 205/2021 da OAB. Não é oferta, captação de clientela nem promessa de resultado. Cada caso é analisado individualmente. <a href="/privacidade/">Política de privacidade</a></p>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="botao cheio" href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20pedido%20no%20INSS%20est%C3%A1%20em%20an%C3%A1lise.">Falar sobre o meu pedido</a>
+</div>
+
+<script>
+  // A barra do celular some enquanto outro botão de WhatsApp já está na tela.
+  (() => {
+    const barra = document.querySelector('.barra')
+    const outros = document.querySelectorAll('.dobra .botao, .contato .botao')
+    if (!barra || !('IntersectionObserver' in window)) return
+    const vistos = new Set()
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target))
+      barra.classList.toggle('escondida', vistos.size > 0)
+    })
+    outros.forEach(b => io.observe(b))
+  })()
+</script>
+</body>
+</html>
