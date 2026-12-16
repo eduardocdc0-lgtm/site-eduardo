@@ -56,4 +56,12 @@ test("a primeira dobra é a arte da campanha, clicável, e a segunda é o mandad
   assert.match(secoes[0], /<a href="https:\/\/wa\.me\/5581992819155[^>]*>\s*<img src="\/img\/pedido-em-analise\.webp"/);
   assert.match(secoes[1], /<h2>[^<]*mandado de segurança/);
   assert.match(secoes[1], /depende do seu direito/);
+  assert.match(secoes[1], /o INSS é obrigado a analisar/);
+  assert.match(secoes[1], /costuma ser de 30 dias/);
+});
+
+test("a terceira dobra é a nota do Google, com link pra conferir", () => {
+  const secoes = [...html.matchAll(/<section[\s\S]*?<\/section>/g)].map((m) => m[0]);
+  assert.match(secoes[2], /189 avaliações no Google/);
+  assert.match(secoes[2], /href="https:\/\/www\.google\.com\/search/);
 });

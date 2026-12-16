@@ -180,6 +180,18 @@
   .agilizar .passos{margin:28px 0 24px}
   .agilizar .passos.um{grid-template-columns:1fr;gap:20px}
   .agilizar .botao{margin-top:26px;width:100%}
+  .agilizar .recado{margin-top:24px;padding:18px 20px;color:var(--preto)}
+  /* terceira dobra: prova social, igual à da home */
+  .nota{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:20px}
+  .nota .n{font-size:44px;font-weight:600;line-height:1}
+  .nota .estrelas{font-size:22px;letter-spacing:2px}
+  .nota .q{font-size:14px;color:var(--cinza-no-branco)}
+  .nota-link{margin-top:6px;font-size:15px}
+  .depo{display:grid;gap:16px;margin-top:28px}
+  .depo blockquote{border:1px solid var(--linha-clara);padding:22px 20px;font-size:15px;display:flex;flex-direction:column;gap:14px}
+  .depo blockquote p{flex:1}
+  .depo cite{font-style:normal;font-size:13px;color:var(--cinza-no-branco)}
+  @media(min-width:760px){.depo{grid-template-columns:repeat(3,1fr);gap:20px}}
   .agilizar .prova{border-color:var(--linha-clara);color:var(--cinza-escuro)}
   .agilizar .prova b{color:var(--preto)}
   .agilizar .foto-nordeste{border:0}
@@ -208,24 +220,41 @@
 <section id="agilizar" class="agilizar">
   <div class="wrap">
     <div>
-      <h2>Existe uma forma de agilizar: o mandado de segurança.</h2>
-      <p>A lei dá prazo pro INSS responder. Quando o seu pedido está completo e esse prazo já passou, o advogado pode levar a demora pra Justiça. O juiz analisa e pode mandar o INSS dar a resposta.</p>
+      <h2>Passou do prazo? Dá pra cobrar com mandado de segurança.</h2>
+      <p>O mandado de segurança é uma ação na Justiça contra a demora do INSS. Serve pra quando o pedido está completo, o prazo da lei já passou e ninguém respondeu.</p>
+      <p class="recado"><b>Quando o juiz concede, o INSS é obrigado a analisar o benefício.</b> Quem marca o prazo é o juiz, e costuma ser de 30 dias.</p>
       <ol class="passos um">
         <li><b>O escritório olha o seu pedido</b>Vê desde quando está parado e se ficou faltando alguma coisa.</li>
         <li><b>Entra com o mandado de segurança</b>Se estiver tudo entregue e o prazo tiver passado, a demora vai pra Justiça.</li>
-        <li><b>O juiz decide</b>Ele pode dar uma data pro INSS terminar a análise.</li>
+        <li><b>O juiz decide</b>Se ele conceder, a ordem vai pro INSS cumprir.</li>
       </ol>
       <p>Isso cobra a resposta. Se ela vai ser sim ou não, depende do seu direito e dos seus documentos, e o escritório olha isso antes.</p>
       <a class="botao escuro" href="https://wa.me/5581992819155?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20meu%20pedido%20no%20INSS%20est%C3%A1%20em%20an%C3%A1lise.">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
-        Ver se cabe no meu caso
+        Mandar o print do meu pedido
       </a>
       <div class="prova">
         <span><b>OAB/PE 64.717</b> · Eduardo Henrique Mara Rodrigues</span>
-        <span><b>Nota 5,0 no Google</b> · 188 avaliações</span>
       </div>
     </div>
     <div class="foto-nordeste"><img src="/img/eduardo-trabalhando.webp" alt="Eduardo Rodrigues, advogado, de blazer azul e braços cruzados" width="760" height="1140" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="avaliacoes" style="padding-top:0">
+  <div class="wrap">
+    <h2>O que falam do escritório no Google.</h2>
+    <div class="nota">
+      <span class="n">5,0</span>
+      <span class="estrelas" aria-hidden="true">★★★★★</span>
+      <span class="q">189 avaliações no Google</span>
+    </div>
+    <a class="link nota-link" href="https://www.google.com/search?q=Eduardo+Rodrigues+Advogado+Carpina" target="_blank" rel="noopener">Ver as avaliações no Google</a>
+    <div class="depo">
+      <blockquote><p>“Foram cuidadosamente explicando minha situação e com orientação de grande valia!”</p><cite>Avaliação no Google</cite></blockquote>
+      <blockquote><p>“No começo fiquei receosa por morar longe e o escritório ser de Carpina. Mas o Dr. Eduardo e a equipe estiveram sempre prontos, no WhatsApp e na ligação, tirando todas as dúvidas.”</p><cite>Cliente atendida à distância</cite></blockquote>
+      <blockquote><p>“Excelente profissional, atencioso, prestativo, super educado.”</p><cite>Avaliação no Google</cite></blockquote>
+    </div>
   </div>
 </section>
 
