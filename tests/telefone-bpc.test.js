@@ -41,6 +41,11 @@ for (const p of paginas) {
     assert.ok(html.includes(`"telephone": "+${NUMERO}"`));
   });
 
+  test(`${p}: a mensagem pronta já conta do filho autista`, () => {
+    const texto = new URL(hidratar(html)["[data-wpp]"].attrs.href).searchParams.get("text");
+    assert.ok(texto.startsWith("Olá! Vim pelo site e tenho um filho autista. "), texto);
+  });
+
   test(`${p}: não sobrou o número do Operacional`, () => {
     assert.doesNotMatch(html, /99930-?4526/);
   });
